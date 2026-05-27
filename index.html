@@ -1,40 +1,332 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>BIQ Trainers</title>
-
-  <style>
-    body {
-      font-family: Arial, sans-serif;
-      background: #111827;
-      color: white;
-      display: flex;
-      justify-content: center;
-      align-items: center;
-      height: 100vh;
-      margin: 0;
-    }
-
-    .container {
-      text-align: center;
-    }
-
-    h1 {
-      font-size: 3rem;
-      margin-bottom: 10px;
-    }
-
-    p {
-      color: #9ca3af;
-    }
-  </style>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="BIQ Training & Learning PLT — HRD Corp approved training provider in Malaysia. Soft skills, business communication, leadership and customer service training." />
+  <title>BIQ Training &amp; Learning PLT — Believing In Quality</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="css/style.css" />
 </head>
 <body>
-  <div class="container">
-    <h1>BIQ Trainers</h1>
-    <p>Website coming soon.</p>
+
+  <!-- ══════════════════ NAVBAR ══════════════════ -->
+  <nav class="navbar" role="navigation" aria-label="Main navigation">
+    <div class="container">
+      <div class="navbar__inner">
+
+        <a href="index.html" class="navbar__logo" aria-label="BIQ Training Home">
+          <div class="navbar__logo-mark">BIQ</div>
+          <div class="navbar__logo-text">
+            <span class="navbar__logo-title">BIQ Training &amp; Learning</span>
+            <span class="navbar__logo-sub">HRD Corp Approved</span>
+          </div>
+        </a>
+
+        <button class="navbar__toggle" aria-label="Toggle navigation" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+
+        <ul class="navbar__nav" role="list">
+          <li><a href="index.html" class="active">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="courses.html">Courses</a></li>
+          <li><a href="contact.html" class="navbar__cta">Contact</a></li>
+        </ul>
+
+      </div>
+    </div>
+  </nav>
+
+  <!-- ══════════════════ HERO ══════════════════ -->
+  <section class="hero" aria-labelledby="hero-heading">
+    <div class="hero__bg"></div>
+    <div class="hero__lines"></div>
+
+    <div class="container">
+      <div class="hero__content">
+
+        <div class="hero__tagline">
+          <div class="hero__tagline-line"></div>
+          <span class="hero__tagline-text">HRD Corp Approved Training Provider</span>
+        </div>
+
+        <h1 id="hero-heading">
+          Elevating People,<br>
+          <em>Transforming Organisations</em>
+        </h1>
+
+        <p class="hero__desc">
+          BIQ Training &amp; Learning PLT delivers practical, quality-focused soft skills
+          and business communication training — grounded in real workplace scenarios
+          and designed to drive lasting performance improvement.
+        </p>
+
+        <div class="hero__actions">
+          <a href="services.html" class="btn btn--primary">Explore Our Services</a>
+          <a href="contact.html" class="btn btn--outline">Get In Touch</a>
+        </div>
+
+        <div class="hero__badge">
+          <div class="hero__badge-dot"></div>
+          <span class="hero__badge-text">Established 2019 &nbsp;·&nbsp; Ampang, Selangor</span>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════ STATS BAR ══════════════════ -->
+  <div class="stats-bar">
+    <div class="container">
+      <div class="stats-bar__inner">
+        <div class="stat-item">
+          <div class="stat-item__number" data-value="30" data-suffix="+">30+</div>
+          <div class="stat-item__label">Years Combined Experience</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-item__number" data-value="50" data-suffix="+">50+</div>
+          <div class="stat-item__label">Training Programmes</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-item__number" data-value="4" data-suffix=" Modes">4 Modes</div>
+          <div class="stat-item__label">F2F, Zoom, Teams, Meet</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-item__number" data-value="100" data-suffix="%">100%</div>
+          <div class="stat-item__label">HRD Corp Claimable</div>
+        </div>
+      </div>
+    </div>
   </div>
+
+  <!-- ══════════════════ WHAT WE DO ══════════════════ -->
+  <section class="section" aria-labelledby="whatwedo-heading">
+    <div class="container">
+
+      <div class="section-header reveal">
+        <div class="eyebrow">What We Do</div>
+        <h2 id="whatwedo-heading">Comprehensive Training Solutions</h2>
+        <div class="divider"></div>
+        <p>
+          We specialise in four core pillars of professional development, each delivered
+          through highly interactive, real-world programmes tailored to your organisation's needs.
+        </p>
+      </div>
+
+      <div class="grid-4" data-stagger>
+        <article class="card reveal">
+          <div class="card__icon">💬</div>
+          <h4>Communication &amp; Soft Skills</h4>
+          <p>Interpersonal effectiveness, assertiveness, emotional intelligence, and professional presence.</p>
+        </article>
+
+        <article class="card reveal">
+          <div class="card__icon">📝</div>
+          <h4>Business English &amp; Writing</h4>
+          <p>Workplace English, professional writing, report writing, and Cambridge Linguaskill certification.</p>
+        </article>
+
+        <article class="card reveal">
+          <div class="card__icon">🎯</div>
+          <h4>Leadership Development</h4>
+          <p>Leading with EQ, managing teams, supervisory skills, and high-performance team building.</p>
+        </article>
+
+        <article class="card reveal">
+          <div class="card__icon">🤝</div>
+          <h4>Customer Service</h4>
+          <p>Service excellence, handling difficult customers, complaint management, and Blue Ocean Strategy.</p>
+        </article>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ══════════════════ ABOUT STRIP ══════════════════ -->
+  <section class="section section--cream" aria-labelledby="about-strip-heading">
+    <div class="container">
+      <div class="highlight-box reveal">
+
+        <div class="highlight-box__main">
+          <div class="eyebrow" style="color:var(--gold-light)">About BIQ</div>
+          <h2 id="about-strip-heading">Believing In Quality Since 2019</h2>
+          <p>
+            BIQ Training &amp; Learning PLT is an HRD Corp approved training provider and consultancy
+            established in 2019. Our team combines full-time and associate trainers with diverse
+            backgrounds, selected for experience, track record, and performance quality.
+          </p>
+          <p style="margin-top:0.75rem;">
+            We offer Public Programmes and In-House training — both face-to-face and via virtual
+            platforms — tailored to meet our clients' specific requirements.
+          </p>
+          <a href="about.html" class="btn btn--outline" style="margin-top:1.75rem;">Learn More About Us</a>
+        </div>
+
+        <div class="highlight-box__aside">
+          <h3>Our Commitment</h3>
+          <ul class="highlight-box__list">
+            <li>Practical, real-life workplace scenarios</li>
+            <li>Quality &amp; transferable skills focus</li>
+            <li>Seasoned, certified facilitators</li>
+            <li>Smart client partnerships</li>
+            <li>Continuous improvement &amp; follow-up</li>
+            <li>Face-to-face or virtual delivery</li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════ KEY PROGRAMMES ══════════════════ -->
+  <section class="section section--dark" aria-labelledby="programmes-heading">
+    <div class="container">
+
+      <div class="section-header reveal">
+        <div class="eyebrow" style="color:var(--gold-light)">Featured Programmes</div>
+        <h2 id="programmes-heading">Programmes That Move the Needle</h2>
+        <div class="divider"></div>
+        <p>A selection of our most impactful training programmes, designed for immediate, measurable results.</p>
+      </div>
+
+      <div class="grid-3" data-stagger>
+
+        <article class="card card--dark reveal">
+          <div class="card__icon">🧠</div>
+          <h4>Emotional Intelligence at Work</h4>
+          <p>Harness EQ to improve relationships, decision-making, and workplace effectiveness.</p>
+        </article>
+
+        <article class="card card--dark reveal">
+          <div class="card__icon">✍️</div>
+          <h4>Professional Business Writing</h4>
+          <p>Clear, concise, and impactful business correspondence — emails, reports, and memos.</p>
+        </article>
+
+        <article class="card card--dark reveal">
+          <div class="card__icon">🗣️</div>
+          <h4>Presentation Skills Masterclass</h4>
+          <p>Commanding presence, persuasive delivery, and audience-centred communication.</p>
+        </article>
+
+        <article class="card card--dark reveal">
+          <div class="card__icon">🏆</div>
+          <h4>Supervisory Development Workshop</h4>
+          <p>Essential supervisory skills to lead, motivate, and develop your team effectively.</p>
+        </article>
+
+        <article class="card card--dark reveal">
+          <div class="card__icon">📞</div>
+          <h4>Customer Service Excellence</h4>
+          <p>Build lasting customer loyalty through exceptional service standards and recovery techniques.</p>
+        </article>
+
+        <article class="card card--dark reveal">
+          <div class="card__icon">🌐</div>
+          <h4>Business English Essentials</h4>
+          <p>Workplace English for professionals — speaking, writing, and communicating with confidence.</p>
+        </article>
+
+      </div>
+
+      <div style="text-align:center; margin-top:3rem;">
+        <a href="courses.html" class="btn btn--primary">View All Courses</a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ══════════════════ CTA ══════════════════ -->
+  <section class="section" aria-labelledby="cta-heading">
+    <div class="container">
+      <div style="text-align:center; max-width:600px; margin:0 auto;" class="reveal">
+        <div class="eyebrow">Ready to Begin?</div>
+        <h2 id="cta-heading">Let's Build Your Team's Potential</h2>
+        <div class="divider" style="margin:1rem auto;"></div>
+        <p style="margin-bottom:2rem;">
+          Whether you need a single workshop or a comprehensive training calendar, we work
+          with you to design programmes that align with your organisational goals.
+        </p>
+        <div style="display:flex; gap:1rem; justify-content:center; flex-wrap:wrap;">
+          <a href="contact.html" class="btn btn--primary">Enquire Now</a>
+          <a href="services.html" class="btn btn--outline-dark">View Services</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════ FOOTER ══════════════════ -->
+  <footer role="contentinfo">
+    <div class="container">
+
+      <div class="footer__grid">
+
+        <div>
+          <div style="display:flex; align-items:center; gap:0.75rem; margin-bottom:1rem;">
+            <div style="width:36px;height:36px;background:var(--gold);display:flex;align-items:center;justify-content:center;font-family:'Playfair Display',serif;font-size:0.9rem;font-weight:700;color:var(--navy);">BIQ</div>
+            <div>
+              <div class="footer__brand-name">BIQ Training &amp; Learning PLT</div>
+              <div class="footer__brand-tagline">"Believing In Quality"</div>
+            </div>
+          </div>
+          <p class="footer__brand-desc">HRD Corp approved training provider and consultancy. Delivering practical, quality-focused professional development since 2019.</p>
+          <div class="contact-social" style="margin-top:1.25rem;">
+            <a href="mailto:biqtrainers@gmail.com" title="Email Us">✉</a>
+            <a href="https://wa.me/60122368242" title="WhatsApp Us">📱</a>
+          </div>
+        </div>
+
+        <div>
+          <div class="footer__col-title">Navigation</div>
+          <ul class="footer__links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="courses.html">Courses</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <div class="footer__col-title">Services</div>
+          <ul class="footer__links">
+            <li><a href="services.html">Communication Skills</a></li>
+            <li><a href="services.html">Business English</a></li>
+            <li><a href="services.html">Leadership Development</a></li>
+            <li><a href="services.html">Customer Service</a></li>
+            <li><a href="services.html">Public Speaking</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <div class="footer__col-title">Contact</div>
+          <ul class="footer__links">
+            <li style="font-size:0.82rem; color:rgba(250,248,243,0.55); line-height:1.6;">
+              B-7-G, Bella Vista Condo,<br>
+              Jalan Cahaya 13, Taman Cahaya,<br>
+              68000 Ampang, Selangor
+            </li>
+            <li><a href="mailto:biqtrainers@gmail.com">biqtrainers@gmail.com</a></li>
+            <li><a href="tel:+60122368242">012-236 8242</a></li>
+            <li><a href="tel:+6036867474">03-686 7474</a></li>
+          </ul>
+        </div>
+
+      </div>
+
+      <div class="footer__bottom">
+        <p class="footer__copy">© 2024 BIQ Training &amp; Learning PLT. All rights reserved.</p>
+        <div class="footer__hrdc">
+          <span>✓</span> HRD Corp Approved Provider
+        </div>
+      </div>
+
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
 </body>
 </html>
