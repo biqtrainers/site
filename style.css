@@ -1086,3 +1086,21 @@ footer {
   .stat-item { padding: 1.5rem 1rem; }
   .stat-item__number { font-size: 2rem; }
 }
+
+.navbar__logo-img {
+  height: 48px;
+  width: auto;
+  background: var(--cream);
+  padding: 3px 8px;
+  border-radius: 6px;
+  flex-shrink: 0;
+}
+
+.footer__logo-img {
+  height: 44px;
+  width: auto;
+  background: var(--cream);
+  padding: 3px 6px;
+  border-radius: 6px;
+  flex-shrink: 0;
+}
